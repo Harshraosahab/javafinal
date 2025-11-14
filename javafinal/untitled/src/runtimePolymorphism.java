@@ -18,7 +18,7 @@ class Manager extends Employee {
     }
 }
 
-public class hello {
+public class runtimePolymorphism {
     public static void main(String[] args) {
         Employee emp;
 
@@ -29,3 +29,4 @@ public class hello {
         emp.work();
     }
 }
+
